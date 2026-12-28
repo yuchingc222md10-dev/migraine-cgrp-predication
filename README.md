@@ -42,9 +42,7 @@ migraine-cgrp-prediction/
     - 使用 **`SHAP` (`TreeExplainer`)** 量化各臨床特徵對預測結果的貢獻度與方向性，繪製 Beeswarm Summary Plot。
 
 ## 3. 實驗結果 (Results)
-
-> *請將下方括號 `[...]` 替換為你實際在 Colab 執行的輸出數值*
-> 
+ 
 
 | **Metric** | **Value (Synthetic Held-out Test Set, N=79)** | **Original Paper (Chiang et al., 2024, N=84)** |
 | --- | --- | --- |
