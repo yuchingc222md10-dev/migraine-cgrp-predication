@@ -19,6 +19,7 @@ migraine-cgrp-prediction/
 │   └── shap_summary_cgrp.png             # SHAP Summary Plot (Beeswarm)
 ├── README.md                             # 專案說明與方法學反思
 └── requirements.txt                      # 套件相依清單
+```
 
 ## 2. 方法學摘要 (Methodology)
 
