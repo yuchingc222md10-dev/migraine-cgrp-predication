@@ -1,4 +1,4 @@
-# migraine-cgrp-predication
+# migraine-cgrp-prediction
 Methodological replication of Chiang et al. (2024) predicting CGRP mAbs response
 # Precision Migraine Treatment: Predicting CGRP mAbs Response (Methodological Replication)
 
@@ -55,7 +55,7 @@ migraine-cgrp-prediction/
 
 ### 視覺化成果
 
-- **SHAP Summary Plot**：`!SHAP Summary Plot`
+- **SHAP Summary Plot**： SHAP Summary Plot
     - *臨床解讀*：低 BMI、較少的基準每月頭痛天數（Baseline MHD）、較少先前預防性藥物失敗次數、合併顱顏自主神經症狀（鼻塞）與先前對 Topiramate 有效，皆傾向正向預測 CGRP mAbs 治療反應。
 
 ## 4. 方法學批判性反思 (Critical Reflection on the Original Study)
